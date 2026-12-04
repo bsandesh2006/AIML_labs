@@ -59,16 +59,16 @@ Each problem statement is included as a PDF in its lab folder.
 
 ## Out-labs
 
-| Lab | Graded? | Topic | What I built |
-|-----|---------|-------|--------------|
-| 1 | ✅ | Regularisation and normalisation | Ridge and lasso regularisation paths on raw vs standardised air-quality data, outlier handling (removal vs robust scaling), and diagnostic case studies on housing, gene and sensor datasets. |
-| 2 | ✅ | Optimisation | Exact pseudoinverse solve vs gradient descent, then iterative least-squares solvers, including an SVRG-style coordinate method with importance sampling (randomised Kaczmarz flavour). Analysed through condition number and stable rank. |
-| 3 | – | Multi-class classification | One-vs-rest, one-vs-one and softmax regression on audio features extracted from instrument recordings. |
-| 4 | ✅ | Large-scale generative classifiers | Softmax generative classifier, importance-sampling estimate of the normaliser, and Noise Contrastive Estimation, with custom samplers and per-class metrics. |
-| 5 | – | Regression trees | Regression CART from scratch (MSE impurity), R²/RMSE, hyperparameter sweeps on Ames and Boston housing. |
-| 6 | – | Kernel ridge regression | Weighted RBF kernel with the feature weights learned by gradient descent on validation loss, with the gradient derived by hand. |
-| 10 | – | Q-learning | Tabular Q-learning on a slippery 5×5 Frozen Lake: ε-greedy with decay, α = 0.1, γ = 0.99, ε decayed by 0.99995 per episode over 30k episodes, greedy policy extraction. |
-| 11 | ✅ | Ensemble methods | Gradient boosting with Huber loss, KNORA-U dynamic ensemble selection (with bootstrapping for duplicate architectures), and a fusion task meant to beat both baselines. |
+| Lab | Topic | What I built |
+|-----|-------|--------------|
+| 1 | Regularisation and normalisation | Ridge and lasso regularisation paths on raw vs standardised air-quality data, outlier handling (removal vs robust scaling), and diagnostic case studies on housing, gene and sensor datasets. |
+| 2 | Optimisation | Exact pseudoinverse solve vs gradient descent, then iterative least-squares solvers, including an SVRG-style coordinate method with importance sampling (randomised Kaczmarz flavour). Analysed through condition number and stable rank. |
+| 3  | Multi-class classification | One-vs-rest, one-vs-one and softmax regression on audio features extracted from instrument recordings. |
+| 4  | Large-scale generative classifiers | Softmax generative classifier, importance-sampling estimate of the normaliser, and Noise Contrastive Estimation, with custom samplers and per-class metrics. |
+| 5  | Regression trees | Regression CART from scratch (MSE impurity), R²/RMSE, hyperparameter sweeps on Ames and Boston housing. |
+| 6  | Kernel ridge regression | Weighted RBF kernel with the feature weights learned by gradient descent on validation loss, with the gradient derived by hand. |
+| 10  | Q-learning | Tabular Q-learning on a slippery 5×5 Frozen Lake: ε-greedy with decay, α = 0.1, γ = 0.99, ε decayed by 0.99995 per episode over 30k episodes, greedy policy extraction. |
+| 11  | Ensemble methods | Gradient boosting with Huber loss, KNORA-U dynamic ensemble selection (with bootstrapping for duplicate architectures), and a fusion task meant to beat both baselines. |
 
 > The out-labs for labs 7 (Mixture of Experts), 8 (CNNs) and 9 (RNN/Transformer prefix-sum) aren't in this repo.
 
